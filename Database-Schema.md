@@ -15,7 +15,7 @@
 | `title`        | string    | not null                  |
 | `user_id`      | integer   | not null, indexed, foreign_key|
 | `public`       | boolean   | not null                  |
-* index on `user_id, unique: 
+* index on `user_id, unique: true`
 * `author_id` references `users`
 ##  `claps`
 | column name    | data type | details                   |
