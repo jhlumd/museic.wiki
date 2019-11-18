@@ -20,6 +20,7 @@
 * `GET /api/favorites/user/:user_id` - returns all snippets favorited by a particular user
 * `POST /api/favorites/snippet/:snippet_id` - favorite a snippet
 * `DELETE /api/favorites/snippet/:snippet_id/` - favorite a snippet
-### `likes`
-* `POST /api/likes/snippet/:snippet_id` - like a snippet
-* `DELETE /api/likes/snippet/:snippet_id` - unlike a snippet
+### `claps`
+* `POST /api/claps/snippet/:snippet_id` - clap (like) a snippet
+* `DELETE /api/claps/snippet/:snippet_id` - unclap a (unlike) snippet
+### `fan` (follow)
